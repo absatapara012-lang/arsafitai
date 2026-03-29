@@ -1,0 +1,15 @@
+{
+  "short_name": "ARSA FIT AI",
+  "name": "ARSA FIT AI | The Future of Fitness Intelligence",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/svg+xml"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#00F2FF",
+  "background_color": "#0F172A"
+}
